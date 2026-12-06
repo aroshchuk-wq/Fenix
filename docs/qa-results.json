@@ -1,0 +1,399 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "title": "Сложное становится реальным — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products",
+      "title": "Продукция — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions",
+      "title": "Комплексные решения — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects",
+      "title": "Проекты — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/production",
+      "title": "Производство — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/about",
+      "title": "О компании — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/contacts",
+      "title": "Контакты — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/privacy",
+      "title": "Политика конфиденциальности — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/consent",
+      "title": "Согласие на обработку данных — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/posm",
+      "title": "POSM и промостойки — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/fences",
+      "title": "Рекламные ограждения — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/custom",
+      "title": "Нестандартные конструкции — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/series",
+      "title": "Мелкосерийное производство — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/outdoor",
+      "title": "Наружная реклама — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/products/interior",
+      "title": "Интерьерная реклама — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/retail",
+      "title": "Для ритейла и торговых сетей — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/brands",
+      "title": "Для брендов и производителей — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/developers",
+      "title": "Для девелоперов и застройщиков — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/developers/construction",
+      "title": "Оформление строительных площадок — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/developers/sales-offices",
+      "title": "Оформление офисов продаж — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/solutions/agencies",
+      "title": "Для агентств и дизайнеров — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/retail-space",
+      "title": "Магазин как единое пространство — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/promo-launch",
+      "title": "Точка притяжения для нового продукта — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/construction-perimeter",
+      "title": "Будущий квартал начинается здесь — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/sales-office",
+      "title": "Первое знакомство с будущим домом — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/ribbon-object",
+      "title": "Идея, которая обрела объём — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/display-series",
+      "title": "Один характер. Целая серия. — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/commercial-facade",
+      "title": "Новый акцент городского фасада — Феникс",
+      "images": "OK",
+      "links": "OK"
+    },
+    {
+      "route": "/projects/wayfinding",
+      "title": "Пространство, в котором легко ориентироваться — Феникс",
+      "images": "OK",
+      "links": "OK"
+    }
+  ],
+  "viewports": [
+    {
+      "width": 1920,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "/contacts",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/products/posm",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/solutions/developers",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/projects",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/projects/ribbon-object",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "/contacts",
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    "All project filters and URL persistence passed",
+    "Context, invalid contact, file attach/remove, consent and demo success passed",
+    "Gallery next/previous keyboard and Escape passed",
+    "Desktop nested mega menu passed",
+    "Mobile navigation, submenu, modal passed",
+    "Direct hash route reload passed"
+  ],
+  "errors": []
+}

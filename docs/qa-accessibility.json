@@ -1,0 +1,8 @@
+{
+  "focusTrap": "passed",
+  "focusReturn": "passed",
+  "requiredFields": "passed",
+  "requiredConsent": "passed",
+  "oversizedFile": "passed",
+  "unknownRoute": "passed"
+}
