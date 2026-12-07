@@ -25,3 +25,12 @@
 Подтвердить контакты и реквизиты; ассортимент и технологии; производственные возможности; биографии и фотографии команды; историю компании; реальные кейсы с материалами, результатами и разрешениями; отзывы. Подтвердить право публичного упоминания клиентов и использования их оригинальных логотипов. Сейчас имена клиентов взяты только из задания и не связаны с вымышленными кейсами.
 
 Заменить демонстрационные изображения на согласованные материалы либо сохранить явную концептуальную маркировку. Галереи показывают концепцию и контекст производства, а не разные ракурсы одного реального объекта. Утвердить юридические документы, оператора и обработку данных перед подключением backend. Формы сейчас не отправляют и не сохраняют данные. Карта — явно обозначенный блок для подтверждённого адреса. Телефон в шапке заменён ссылкой на контакты, поскольку номер не предоставлен.
+
+## Обновление главной, декабрь 2026
+
+Ещё две концептуальные иллюстрации созданы ImageGen и оптимизированы в WebP. Это не фотографии производства «Феникса».
+
+- `printing.webp`: Wide editorial industrial photograph of a large flatbed UV printer in clean advertising fabrication workshop printing bold orange yellow black geometric graphic on rigid white panel; low 3/4 view, print head, dark neutral workshop daylight, no text/logos/workers; fictional demo;16:9.
+- `assembly.webp`: Wide editorial photo unbranded orange channel letters white acrylic faces on bench, technician gloved hands fitting components, alu/tools, no face/brand/readable text, fictional demo16:9.
+
+Способы связи сверены с формой https://i-cut.pro/: Телефон, Telegram, WhatsApp, MAX. Контакты этого сайта не перенесены: заказчик явно попросил оставить заглушки.

@@ -1,0 +1,213 @@
+{
+  "viewports": [
+    {
+      "width": 1920,
+      "section": ".immersive-hero",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".home-products",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".solutions-section",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".featured-projects",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".home-production",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".how-we-work",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".cta",
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "section": ".home-contacts",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".immersive-hero",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".home-products",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".solutions-section",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".featured-projects",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".home-production",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".how-we-work",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".cta",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "section": ".home-contacts",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".immersive-hero",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".home-products",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".solutions-section",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".featured-projects",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".home-production",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".how-we-work",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".cta",
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "section": ".home-contacts",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".immersive-hero",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".home-products",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".solutions-section",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".featured-projects",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".home-production",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".how-we-work",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".cta",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "section": ".home-contacts",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".immersive-hero",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".home-products",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".solutions-section",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".featured-projects",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".home-production",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".how-we-work",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".cta",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "section": ".home-contacts",
+      "overflow": false
+    }
+  ],
+  "interactions": [
+    "Slider 65/35, forward, backward, wrap and keyboard passed",
+    "Mobile horizontal swipe passed",
+    "Production panels, images, content and keyboard passed",
+    "All four contact methods: validation, attach/remove, demo success passed",
+    "Homepage modal, context, mobile navigation and unchanged inner-page form passed",
+    "Contact placeholders: no unconfirmed address, account or map connection"
+  ],
+  "errors": []
+}
