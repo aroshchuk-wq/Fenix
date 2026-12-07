@@ -34,3 +34,9 @@
 - `assembly.webp`: Wide editorial photo unbranded orange channel letters white acrylic faces on bench, technician gloved hands fitting components, alu/tools, no face/brand/readable text, fictional demo16:9.
 
 Способы связи сверены с формой https://i-cut.pro/: Телефон, Telegram, WhatsApp, MAX. Контакты этого сайта не перенесены: заказчик явно попросил оставить заглушки.
+
+## Финальная демонстрационная версия
+
+`posm-retail.webp` — дополнительное концептуальное изображение ImageGen, оптимизированное для третьего слайда первого экрана. Промпт: Wide 16:9 premium realistic architectural photograph for corporate advertising fabrication website hero. Several elegant orange charcoal and yellow POSM floor display stands and branded shelf-end units within a bright contemporary retail store. Attractive acrylic metal construction, unbranded merchandise, no readable text or logos, no people. Camera at eye level, display units featured on right two thirds, quieter darker store aisle on left suitable for overlaid white heading. Professional advertising production portfolio concept, fictional demonstration not real company work. High detail warm balanced light.
+
+`logo-transparent.svg` — исходный логотип внутри SVG с прозрачностью белого фона и чёрными надписями для светлого общего футера. Геометрия знака не перерисована. `logo-dark.svg` остаётся версией для первого экрана.

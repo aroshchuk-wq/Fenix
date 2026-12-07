@@ -1,6 +1,5 @@
 // Homepage-specific content. Existing catalogue records and routes remain unchanged.
-export const heroMedia: { image: string; video?: string } = { image: 'production' };
-// Add a local, approved video URL here to replace the photograph. The photo stays as its poster.
+export const heroSlides=[{image:'posm',title:'Промостойки'},{image:'retail',title:'Наружная реклама'},{image:'posm-retail',title:'POSM в торговом пространстве'}];
 export const productionDirections = [
   {id:'printing', label:'Печать', title:'Графика становится частью объекта', image:'printing', description:'Рекламная графика связывает отдельные изделия в цельный образ. Обсуждаем носитель, цвет, условия размещения и сочетание с конструкцией.', operations:['Печать рекламных материалов','Печать на различных поверхностях','Изготовление графических элементов оформления'], note:'Предварительное направление из брифа. Способы печати и доступные материалы требуют подтверждения по задаче.', link:false},
   {id:'cutting', label:'Резка материалов', title:'Точная форма начинается с раскроя', image:'production', description:'Подбираем способ обработки под материал, контур и назначение детали. От готового чертежа или эскиза — к заготовкам для вашего проекта.', operations:['Лазерная резка','Фрезерная резка','Планшетная плоттерная резка'], note:'Направления резки представлены на i-cut.pro. Параметры заказа уточняются по макету.', link:true},

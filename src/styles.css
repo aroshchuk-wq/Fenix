@@ -8,3 +8,13 @@
 .grid>.product-card:nth-child(n){grid-column:auto}
 .file-label input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
 .file-label:focus-within{outline:2px solid var(--orange);outline-offset:6px}
+/* Final prototype review: shared footer and compact portfolio introduction. */
+.footer-logo{background:transparent}
+.footer-bottom>span{max-width:510px;line-height:1.6}
+.projects-intro{padding-top:24px}
+.projects-intro>.eyebrow{margin-bottom:14px}
+.projects-intro>p{margin-top:16px}
+.projects-intro .filters{margin-top:24px;margin-bottom:12px}
+.projects-intro .project-catalog{margin-top:22px}
+@media(min-width:1051px){.projects-intro h1{font-size:clamp(48px,4vw,70px)}.projects-intro h1 br{display:none}}
+@media(max-width:767px){.projects-intro{padding-top:24px}}

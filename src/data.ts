@@ -32,3 +32,8 @@ export const steps=['Обсуждение задачи','Разработка р
 export const clients=['Пятёрочка','Перекрёсток','ВкусВилл','SimpleWine','SUNLIGHT'];
 export const nav=[['/products','Продукция'],['/solutions','Решения'],['/projects','Проекты'],['/production','Производство'],['/about','О компании'],['/contacts','Контакты']];
 export const asset=(name:string)=>`${import.meta.env.BASE_URL}assets/${name}.webp`;
+
+// Shared overview order; category records and routes remain unchanged.
+export const productOverviewOrder=['posm','outdoor','fences','custom','series','interior'];
+export const overviewProducts=productOverviewOrder.map(slug=>products.find(p=>p.slug===slug)!);
+export const overviewSolutions=solutions.filter(s=>!s.slug.includes('/'));

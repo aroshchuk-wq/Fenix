@@ -1,0 +1,200 @@
+{
+  "checks": [
+    "Slideshow auto 2.5 seconds, manual selection and pause; stationary hero content",
+    "Desktop whole-item hover, menu travel, delayed close and primary link",
+    "Products shared 2+4 order; four solution groups with retained developer subpages",
+    "40 responsive checks; all forms share four methods; footer asset and homepage block removal",
+    "Page and modal context for products/solutions/projects; four contact methods validate and submit demo, attachment removal",
+    "Featured projects and production tabs preserved",
+    "Mobile tap menu and unified modal form",
+    "Reduced-motion stops auto-rotation"
+  ],
+  "viewports": [
+    {
+      "width": 1920,
+      "route": "/"
+    },
+    {
+      "width": 1920,
+      "route": "/products"
+    },
+    {
+      "width": 1920,
+      "route": "/solutions"
+    },
+    {
+      "width": 1920,
+      "route": "/projects"
+    },
+    {
+      "width": 1920,
+      "route": "/products/posm"
+    },
+    {
+      "width": 1920,
+      "route": "/solutions/developers"
+    },
+    {
+      "width": 1920,
+      "route": "/projects/ribbon-object"
+    },
+    {
+      "width": 1920,
+      "route": "/contacts"
+    },
+    {
+      "width": 1440,
+      "route": "/"
+    },
+    {
+      "width": 1440,
+      "route": "/products"
+    },
+    {
+      "width": 1440,
+      "route": "/solutions"
+    },
+    {
+      "width": 1440,
+      "route": "/projects"
+    },
+    {
+      "width": 1440,
+      "route": "/products/posm"
+    },
+    {
+      "width": 1440,
+      "route": "/solutions/developers"
+    },
+    {
+      "width": 1440,
+      "route": "/projects/ribbon-object"
+    },
+    {
+      "width": 1440,
+      "route": "/contacts"
+    },
+    {
+      "width": 1280,
+      "route": "/"
+    },
+    {
+      "width": 1280,
+      "route": "/products"
+    },
+    {
+      "width": 1280,
+      "route": "/solutions"
+    },
+    {
+      "width": 1280,
+      "route": "/projects"
+    },
+    {
+      "width": 1280,
+      "route": "/products/posm"
+    },
+    {
+      "width": 1280,
+      "route": "/solutions/developers"
+    },
+    {
+      "width": 1280,
+      "route": "/projects/ribbon-object"
+    },
+    {
+      "width": 1280,
+      "route": "/contacts"
+    },
+    {
+      "width": 768,
+      "route": "/"
+    },
+    {
+      "width": 768,
+      "route": "/products"
+    },
+    {
+      "width": 768,
+      "route": "/solutions"
+    },
+    {
+      "width": 768,
+      "route": "/projects"
+    },
+    {
+      "width": 768,
+      "route": "/products/posm"
+    },
+    {
+      "width": 768,
+      "route": "/solutions/developers"
+    },
+    {
+      "width": 768,
+      "route": "/projects/ribbon-object"
+    },
+    {
+      "width": 768,
+      "route": "/contacts"
+    },
+    {
+      "width": 390,
+      "route": "/"
+    },
+    {
+      "width": 390,
+      "route": "/products"
+    },
+    {
+      "width": 390,
+      "route": "/solutions"
+    },
+    {
+      "width": 390,
+      "route": "/projects"
+    },
+    {
+      "width": 390,
+      "route": "/products/posm"
+    },
+    {
+      "width": 390,
+      "route": "/solutions/developers"
+    },
+    {
+      "width": 390,
+      "route": "/projects/ribbon-object"
+    },
+    {
+      "width": 390,
+      "route": "/contacts"
+    }
+  ],
+  "portfolio": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "imageTop": 469.90625,
+      "imageHeight": 579.46875,
+      "visibleFraction": 1.05
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "imageTop": 442,
+      "imageHeight": 432.265625,
+      "visibleFraction": 1.06
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "imageTop": 486.359375,
+      "imageHeight": 383.203125,
+      "visibleFraction": 0.82
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "posts": []
+}
