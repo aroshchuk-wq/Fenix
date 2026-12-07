@@ -1,0 +1,153 @@
+{
+  "report": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "header": 90,
+      "sections": [
+        {
+          "section": "section home-products",
+          "height": 1057,
+          "viewportRatio": 0.98
+        },
+        {
+          "section": "section solutions-section",
+          "height": 959,
+          "viewportRatio": 0.89
+        },
+        {
+          "section": "section featured-projects",
+          "height": 1029,
+          "viewportRatio": 0.95
+        },
+        {
+          "section": "section production-home home-production",
+          "height": 1047,
+          "viewportRatio": 0.97
+        },
+        {
+          "section": "section how-we-work",
+          "height": 606,
+          "viewportRatio": 0.56
+        },
+        {
+          "section": "cta section",
+          "height": 1015,
+          "viewportRatio": 0.94
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "header": 82.5,
+      "sections": [
+        {
+          "section": "section home-products",
+          "height": 1044,
+          "viewportRatio": 1.16
+        },
+        {
+          "section": "section solutions-section",
+          "height": 870,
+          "viewportRatio": 0.97
+        },
+        {
+          "section": "section featured-projects",
+          "height": 823,
+          "viewportRatio": 0.91
+        },
+        {
+          "section": "section production-home home-production",
+          "height": 921,
+          "viewportRatio": 1.02
+        },
+        {
+          "section": "section how-we-work",
+          "height": 600,
+          "viewportRatio": 0.67
+        },
+        {
+          "section": "cta section",
+          "height": 962,
+          "viewportRatio": 1.07
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "header": 82.5,
+      "sections": [
+        {
+          "section": "section home-products",
+          "height": 1021,
+          "viewportRatio": 1.28
+        },
+        {
+          "section": "section solutions-section",
+          "height": 835,
+          "viewportRatio": 1.04
+        },
+        {
+          "section": "section featured-projects",
+          "height": 754,
+          "viewportRatio": 0.94
+        },
+        {
+          "section": "section production-home home-production",
+          "height": 893,
+          "viewportRatio": 1.12
+        },
+        {
+          "section": "section how-we-work",
+          "height": 580,
+          "viewportRatio": 0.73
+        },
+        {
+          "section": "cta section",
+          "height": 964,
+          "viewportRatio": 1.2
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "header": 60,
+      "sections": [
+        {
+          "section": "section home-products",
+          "height": 2535,
+          "viewportRatio": 3
+        },
+        {
+          "section": "section solutions-section",
+          "height": 1258,
+          "viewportRatio": 1.49
+        },
+        {
+          "section": "section featured-projects",
+          "height": 831,
+          "viewportRatio": 0.98
+        },
+        {
+          "section": "section production-home home-production",
+          "height": 1448,
+          "viewportRatio": 1.72
+        },
+        {
+          "section": "section how-we-work",
+          "height": 1196,
+          "viewportRatio": 1.42
+        },
+        {
+          "section": "cta section",
+          "height": 1399,
+          "viewportRatio": 1.66
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

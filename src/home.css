@@ -162,3 +162,39 @@
 @media(prefers-reduced-motion:reduce){.immersive-background:has(video){background:transparent}}
 .contact-form .method-option input[type=radio]{position:absolute;left:0;top:0;width:1px;height:1px;min-height:0;padding:0;margin:0;clip-path:inset(50%);overflow:hidden}
 .home-page :is(button,input,select,textarea,a,[tabindex]){scroll-margin-top:140px}
+/* Refinement: compact sections, with comfortable type and controls retained. */
+.home-page{--home-space:clamp(72px,5.45vw,112px)}
+.home-page .section-head{margin-bottom:36px}
+.home-header .logo{background:transparent;padding:0}
+.home-header.is-solid .header-inner{min-height:82.5px;padding-top:10px;padding-bottom:10px}
+.home-header.is-solid .logo{width:157.5px}
+.home-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 28px}
+.home-product-grid .product-card:nth-child(n){grid-column:span 1}
+.home-product-grid .product-card:nth-child(-n+2){grid-column:span 2}
+.home-product-grid .image-wrap img{height:190px;aspect-ratio:auto}
+.home-product-grid .product-card:nth-child(-n+2) img{height:250px}
+.home-product-grid .product-card h3{margin-top:16px}
+.home-product-grid .product-card:nth-child(n+3) h3{font-size:24px}
+.home-page .solutions-editorial,.home-page .solution-preview{min-height:500px}
+.home-page .sector{padding-top:21px;padding-bottom:21px}
+.home-page .sector p{margin-top:12px}
+.home-page .slider-top{margin-bottom:28px}
+.home-page .project-slider{height:clamp(390px,31vw,590px)}
+.home-page .slider-photo{height:clamp(265px,24vw,460px)}
+.home-page .production-lead{margin-bottom:30px}
+.home-page .production-tabs{margin-bottom:32px}
+.home-page .production-tabs button{padding-top:22px;padding-bottom:22px}
+.home-page .production-feature-image{min-height:420px}
+.home-page .production-feature-copy{padding:0}
+.home-page .production-feature-copy>p{margin-top:18px}
+.home-page .production-feature-copy ul{margin:18px 0}
+.home-page .production-feature-copy li{padding:10px 0}
+.home-page .principles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.home-page .principles article{border:0;padding:0}
+.home-page .principles svg{display:block;width:32px;height:32px;margin-bottom:24px;color:var(--orange)}
+.home-page .principles h3{font-size:27px}
+.home-page .principles p{margin-top:18px}
+@media(min-width:1800px){.home-header.is-solid .header-inner{min-height:90px}.home-header.is-solid .logo{width:187.5px}.home-page .solutions-editorial,.home-page .solution-preview{min-height:548px}.home-page .production-feature-image{min-height:495px}}
+@media(min-width:768px) and (max-width:1279px){.home-header.is-solid .header-inner{min-height:73.5px}.home-header.is-solid .logo{width:131px}}
+@media(min-width:768px) and (max-width:1050px){.home-header.is-solid .header-inner{min-height:67.5px}.home-page .principles{grid-template-columns:repeat(2,minmax(0,1fr))}.home-product-grid .product-card:nth-child(n){grid-column:span 2}.home-page .production-feature-image{min-height:340px}}
+@media(max-width:767px){.home-page{--home-space:56px}.home-page .section-head{margin-bottom:28px}.home-header.is-solid .header-inner{min-height:60px;padding-top:8px;padding-bottom:8px}.home-header.is-solid .logo{width:116px}.home-header.is-solid .mobile-open{max-height:calc(100dvh - 60px)}.home-product-grid{grid-template-columns:1fr;gap:32px}.home-product-grid .product-card:nth-child(n){grid-column:auto}.home-product-grid .product-card:nth-child(n) img{height:auto;aspect-ratio:1.55}.home-product-grid .product-card:nth-child(n) h3{font-size:25px}.home-page .solutions-editorial{min-height:0}.home-page .solution-preview{min-height:280px}.home-page .sector{padding-top:20px;padding-bottom:20px}.home-page .project-slider{height:430px}.home-page .slider-photo{height:270px}.home-page .production-feature-image{min-height:270px}.home-page .production-tabs button{padding-top:18px;padding-bottom:18px}.home-page .principles{grid-template-columns:1fr;gap:32px}.home-page .principles svg{margin-bottom:16px}.home-page .principles h3{font-size:26px}}
